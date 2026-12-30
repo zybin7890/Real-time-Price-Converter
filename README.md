@@ -1,6 +1,6 @@
 # Real-time Price Converter / 实时价格汇率换算器
 
-![License: GPL-3.0](https://img.shields.io/badge/License-GPLv3-blue.svg)
+[License / 自定义许可](LICENSE) · Noncommercial · No Rust ports · MITNC-1.0 exclusion
 
 A Tampermonkey userscript that detects prices on shopping websites and shows converted values next to the original price.  
 一个用于 Tampermonkey 的用户脚本，用来在购物网站上识别价格，并在原价旁边显示换算后的目标货币价格。
@@ -286,8 +286,14 @@ USD、EUR、GBP、JPY、CNY、TWD、HKD、SGD、AUD、CAD、NZD、KRW、INR、TH
 
 ## License / 许可证
 
-This project is licensed under **GNU General Public License v3.0**.  
-本项目采用 **GNU General Public License v3.0** 开源协议。
+自有部分适用[自定义许可](LICENSE)，以 **AGPL-3.0-or-later** 为基础。**禁止商用，禁止用 Rust 改写或移植全部或部分内容。** 分发修改版须保留相同条款，分发二进制须按许可提供对应源码。通过网络提供修改版时，须向远程用户提供免费的对应源码下载。
 
-See the `LICENSE` file for the full license text.  
-完整许可证文本请查看仓库中的 `LICENSE` 文件。
+Claude 相关限制参照 [MITNC-1.0 第 2 节](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE#L23-L79)。Anthropic、其关联方及为其利益运行的 Claude 等系统不获授权。独立用户在遵守其余条款、用途与 Anthropic 无关时可自选工具。Anthropic 不因此获得留存、训练或评测权。
+
+第三方内容沿用各自许可。此前版本已经授予的权利不变。
+
+Original material is covered by a [custom license](LICENSE) based on **AGPL-3.0-or-later**. Commercial use and full or partial Rust rewrites or ports are prohibited. Distribute modifications on the same terms and supply corresponding source for binaries. Offer remote users a free source download for modified network services.
+
+The [MITNC-1.0 section 2](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE#L23-L79) exclusion covers Anthropic, its affiliates, and systems such as Claude acting for their benefit. Independent users may choose tools for their own non-Anthropic purposes under the remaining terms. This grants Anthropic no retention, training, or evaluation rights.
+
+Third-party licenses and rights granted for earlier versions remain in effect.

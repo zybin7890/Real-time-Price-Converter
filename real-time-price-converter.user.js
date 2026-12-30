@@ -8,7 +8,7 @@
 // @description:zh-CN 在购物网站上识别价格，并实时显示目标货币换算结果。
 // @description:en Detect prices on shopping websites and show converted values in real time.
 // @author       zybin
-// @license      GPL-3.0-only
+// @license      LicenseRef-AGPL-3.0-or-later-NC-NoRust-MITNC-1.0
 // @match        *://*/*
 // @grant        GM_getValue
 // @grant        GM_setValue
@@ -18,6 +18,7 @@
 // @downloadURL  https://update.greasyfork.org/scripts/572072/Real-time%20Price%20Converter.user.js
 // @updateURL    https://update.greasyfork.org/scripts/572072/Real-time%20Price%20Converter.meta.js
 // ==/UserScript==
+// License terms: https://github.com/zybin7890/Real-time-Price-Converter/blob/main/LICENSE
 
 (function ()
 {
